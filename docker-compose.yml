@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  php-server:
+    build: .
+    container_name: php_server
+    ports:
+      - "8080:8080"  # HTTP port
+      - "8081:8081"  # WebSocket port
+    restart: unless-stopped
